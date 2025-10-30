@@ -1,24 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+
+import React from 'react'
+import 'bootstrap/dist/css/bootstrap.min.css';
+import '../src/App.css'
+import Banner from '../src/Components/Banner/index'
+import About from '../src/Components/About/index'
+import Services from '../src/Components/Services/index'
+import Choice from '../src/Components/Choice/index'
+import Clients from '../src/Components/Clients/index'
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Banner />
+      <About />
+      <Services />
+      <Choice />
+      <Clients />
+    </>
   );
 }
 

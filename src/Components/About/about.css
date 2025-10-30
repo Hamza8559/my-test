@@ -1,0 +1,14 @@
+.about-section{}
+.about-section h5{
+    color: black;
+    font-weight: 700;
+    font-size: 30px;
+}
+.about-section h5 span{
+    color: #e01923;
+    display: inline;
+}
+.about-section p{
+    font-size: 18px;
+    margin-bottom: 30px;
+}

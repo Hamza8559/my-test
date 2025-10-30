@@ -1,0 +1,46 @@
+.choice-section {
+    background: #eaedef;
+    color: black;
+    margin-top: 11rem;
+    padding: 7rem 0;
+    text-align: center;
+}
+
+.choice-section h5 {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.choice-section p {
+font-size: 18px;
+    padding: 0 15rem;
+    font-weight: 500;
+}
+
+.choiceSlider .slider-content{
+    display: flex !important
+;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border-radius: 50%;
+    padding: 65px 1px;
+}
+
+.choiceSlider .slick-active{}
+.choiceSlider  .slider-content div img{
+    display: block;
+    margin: auto;
+    height: 50px;
+    width: 50px;
+}
+.choiceSlider .slider-content div span{
+    font-weight: 600;
+    color: black;
+}
+.choiceSlider .slider-content div p{
+    font-size: 15px;
+    color: black;
+    font-weight: 400;
+        padding: 0 30px;
+}

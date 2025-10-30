@@ -1,0 +1,37 @@
+.actionButton {
+  background: linear-gradient(90deg, #8b0000 0%, #c00000 50%, #8b0000 100%);
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.actionButton::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255,255,255,0.4), rgba(255,255,255,0));
+  transform: skewX(-25deg);
+  transition: all 0.6s ease;
+}
+
+.actionButton:hover::before {
+  left: 125%;
+}
+
+.actionButton:hover {
+  background: linear-gradient(90deg, #a00000 0%, #e00000 50%, #a00000 100%);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+  transform: translateY(-2px);
+}
